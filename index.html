@@ -20,12 +20,25 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-1HHLD4DR3F');
 </script>
+<style>
+.header nav a[href="#programs"]{color:#82d9ff;font-weight:650}
+@media(max-width:1050px){.header{display:grid;grid-template-columns:auto 1fr;gap:1rem}.header nav{grid-row:2;grid-column:1/-1;justify-content:space-between;flex-wrap:wrap}}
+@media(max-width:520px){.header nav{display:grid;grid-template-columns:1fr 1fr;gap:.55rem 1rem}.header nav a:nth-child(even){text-align:right}}
+#programs{padding-top:2.7rem;scroll-margin-top:1rem}
+.nf-card{display:flex;align-items:center;gap:1.4rem;padding:clamp(1.25rem,3vw,2rem);margin-top:1.2rem;background:linear-gradient(115deg,#09162c,#123d70);color:white;border-radius:1.25rem}
+.nf-card strong{font-size:clamp(1.3rem,3vw,1.85rem);line-height:1.2}
+.nf-card p{margin:.45rem 0 0;color:#dbeafe}
+.nf-card span{display:block;color:#85deff;font-weight:600;margin-top:.6rem;font-size:.9rem}
+.nf-card a{margin-left:auto;background:#79dbff;color:#09162c;padding:.85rem 1.25rem;text-decoration:none;font-weight:700;border-radius:.7rem;white-space:nowrap}
+.nf-card a:hover{background:white}
+@media(max-width:720px){.nf-card{display:block}.nf-card a{display:inline-block;margin-top:1.1rem}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">К содержимому</a>
 <header><div class="wrap header">
 <a class="brand" href="#" aria-label="NetInfra — главная"><span class="mark" aria-hidden="true">N</span><span>Net<strong>Infra</strong><small>IT SERVICE</small></span></a>
-<nav aria-label="Главное меню"><a href="#services">Услуги</a><a href="#support">Поддержка</a><a href="#contacts">Контакты</a></nav>
+<nav aria-label="Главное меню"><a href="#services">Услуги</a><a href="#programs">Программы</a><a href="#support">Поддержка</a><a href="#contacts">Контакты</a></nav>
 <div class="header-tools"><div class="lang-switch" role="group" aria-label="Language / Язык"><a href="/" lang="ru" hreflang="ru" aria-current="page">RU</a><a href="/en/" lang="en" hreflang="en">EN</a><a href="/uz/" lang="uz" hreflang="uz">UZ</a></div><a class="phone" href="tel:+998930875533">+998 93 087 55 33</a></div>
 </div></header>
 <main id="main">
@@ -34,6 +47,10 @@ gtag('config', 'G-1HHLD4DR3F');
 <div class="actions"><a class="button" href="#contacts">Обсудить задачу</a><a class="button outline" href="#services">Посмотреть услуги</a></div></div>
 <img class="hero-image" src="hero.webp" width="557" height="346" alt="Серверные стойки, ноутбук и сетевое оборудование NetInfra" fetchpriority="high">
 </div></section>
+<section class="wrap" id="programs">
+<h2>Наши программы</h2>
+<div class="nf-card"><div><strong>NetInfra Finance Premium</strong><p>Личный бюджет, платежи, долги и финансы компании в одном приложении.</p><span>Windows · Android · Beta · 30 дней бесплатно</span></div><a href="/finance/">Подробнее и скачать →</a></div>
+</section>
 <section class="wrap section" id="services">
 <h2>Услуги</h2><p class="intro">От ремонта отдельного устройства до обслуживания IT-инфраструктуры офиса.</p>
 <div class="cards">
